@@ -1,5 +1,5 @@
 {
-    "valid_for_date": "2026-12-31",
+    "valid_for_date": "2027-01-01",
     "symbol_keyword": [
         "XAU",
         "GOLD",
@@ -7,13 +7,13 @@
         "SPX",
         "US500"
     ],
-    "status": "normal",
-    "close_time_utc": "",
-    "event_name": "None",
+    "status": "early_close",
+    "close_time_utc": "2027-01-01 17:00:00",
+    "event_name": "New Year's Day",
     "sources": {
         "cme_us": {
-            "status": "normal",
-            "event": "None"
+            "status": "early_close",
+            "event": "New Year's Day"
         }
     }
 }
